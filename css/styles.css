@@ -620,13 +620,16 @@ h2.section-title{
   .events-marquee{overflow-x:auto}
 }
 
-.ev-holiday  .event-img{background-image:url('https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=80')}
-.ev-wedding  .event-img{background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80')}
-.ev-corporate .event-img{background-image:url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80')}
-.ev-college  .event-img{background-image:url('https://images.unsplash.com/photo-1607013251379-e6eecfffe234?auto=format&fit=crop&w=800&q=80')}
-.ev-private  .event-img{background-image:url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80')}
-.ev-mitzvah  .event-img{background-image:url('https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=800&q=80')}
-.ev-dj       .event-img{background-image:url('https://images.unsplash.com/photo-1493676304819-0d7a8d026dcf?auto=format&fit=crop&w=800&q=80')}
+.ev-holiday    .event-img{background-image:url('../assets/events/holiday-parties.jpg')}
+.ev-wedding    .event-img{background-image:url('../assets/events/weddings.jpg')}
+.ev-corporate  .event-img{background-image:url('../assets/events/corporate-events.jpg')}
+.ev-college    .event-img{background-image:url('../assets/events/colleges.jpg')}
+.ev-private    .event-img{background-image:url('../assets/events/private-social.jpg')}
+.ev-mitzvah    .event-img{background-image:url('../assets/events/mitzvahs.jpg')}
+.ev-dj         .event-img{background-image:url('../assets/events/planners-djs.webp')}
+.ev-graduation .event-img{background-image:url('../assets/events/graduation.jpg')}
+.ev-brand      .event-img{background-image:url('../assets/events/brand-activation.jpg')}
+.ev-sweet16    .event-img{background-image:url('../assets/events/sweet-sixteens.jpg')}
 
 /* ====== AI BENTO ====== */
 .bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:18px}
@@ -1223,7 +1226,7 @@ a.fcb-item:hover{color:var(--brand-blue-light)}
 /* Booth grid */
 .all-booths-section{padding:60px 0 110px}
 .all-booths-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:start;
 }
 .booth-detail-card{
   background:var(--surface);border:1px solid var(--border);

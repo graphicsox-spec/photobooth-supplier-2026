@@ -119,11 +119,12 @@
       reveal.observe(el);
     });
 
-  // ----- Events marquee - duplicate cards for a seamless infinite scroll -----
+  // ----- Events marquee - duplicate cards for infinite scroll -----
   const eventsTrack = document.getElementById('events-track');
   if (eventsTrack && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const origCount = eventsTrack.children.length;
     eventsTrack.innerHTML += eventsTrack.innerHTML; // second identical copy
-    eventsTrack.querySelectorAll(':scope > *:nth-child(n+8)')
+    Array.from(eventsTrack.children).slice(origCount)
       .forEach((el) => el.setAttribute('aria-hidden', 'true'));
   }
 
